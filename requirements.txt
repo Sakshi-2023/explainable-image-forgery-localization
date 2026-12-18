@@ -1,0 +1,15 @@
+torch
+torchvision
+numpy
+pandas
+scipy
+scikit-learn
+opencv-python
+Pillow
+matplotlib
+yacs
+timm==0.9.16
+diffusers
+accelerate
+pycocotools
+# LaMa generation only; install with: pip install --no-deps simple-lama-inpainting==0.1.2

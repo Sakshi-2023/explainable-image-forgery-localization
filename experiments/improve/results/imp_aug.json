@@ -1,0 +1,60 @@
+{
+ "args": {
+  "name": "aug",
+  "dino": "vits14",
+  "lora": 0,
+  "epochs": 8,
+  "bs": 4,
+  "lr": 0.0001,
+  "lr_lora": 0.0002,
+  "no_aug": false,
+  "dice": 1.0,
+  "seed": 0,
+  "limit": 0
+ },
+ "epochs": [
+  {
+   "epoch": 1,
+   "loss": 0.993775048776835,
+   "val_pooled_iou": 0.4588979286987997
+  },
+  {
+   "epoch": 2,
+   "loss": 0.9258454320310544,
+   "val_pooled_iou": 0.4742232266697466
+  },
+  {
+   "epoch": 3,
+   "loss": 0.9111288130784235,
+   "val_pooled_iou": 0.5161970406314161
+  },
+  {
+   "epoch": 4,
+   "loss": 0.8846654943057469,
+   "val_pooled_iou": 0.47731740165732556
+  },
+  {
+   "epoch": 5,
+   "loss": 0.8726974088604711,
+   "val_pooled_iou": 0.5430847073517513
+  },
+  {
+   "epoch": 6,
+   "loss": 0.8637849102501108,
+   "val_pooled_iou": 0.536761981703059
+  },
+  {
+   "epoch": 7,
+   "loss": 0.8418702908924648,
+   "val_pooled_iou": 0.5271633513347337
+  },
+  {
+   "epoch": 8,
+   "loss": 0.8314340910991701,
+   "val_pooled_iou": 0.5545569961996777
+  }
+ ],
+ "best_epoch": 8,
+ "best_val": 0.5545569961996777,
+ "finished": true
+}

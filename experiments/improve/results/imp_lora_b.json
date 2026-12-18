@@ -1,0 +1,45 @@
+{
+ "args": {
+  "name": "lora_b",
+  "dino": "vitb14_reg",
+  "lora": 16,
+  "epochs": 5,
+  "bs": 4,
+  "lr": 0.0001,
+  "lr_lora": 0.0002,
+  "no_aug": false,
+  "dice": 1.0,
+  "seed": 0,
+  "limit": 0
+ },
+ "epochs": [
+  {
+   "epoch": 1,
+   "loss": 0.8918392602886472,
+   "val_pooled_iou": 0.7132798270364044
+  },
+  {
+   "epoch": 2,
+   "loss": 0.6507176654929875,
+   "val_pooled_iou": 0.6591285638101805
+  },
+  {
+   "epoch": 3,
+   "loss": 0.5221076200864896,
+   "val_pooled_iou": 0.7635395273015227
+  },
+  {
+   "epoch": 4,
+   "loss": 0.42768818086185373,
+   "val_pooled_iou": 0.7334312798400423
+  },
+  {
+   "epoch": 5,
+   "loss": 0.38681455762790784,
+   "val_pooled_iou": 0.7585973697577052
+  }
+ ],
+ "best_epoch": 3,
+ "best_val": 0.7635395273015227,
+ "finished": true
+}

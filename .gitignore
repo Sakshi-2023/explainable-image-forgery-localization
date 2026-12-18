@@ -1,0 +1,36 @@
+# Whitelist: ignore everything, then allow the project's own code and result tables.
+# Datasets, weights, papers and third-party repos stay local.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/docs/
+!/notebooks/
+!/experiments/
+
+/experiments/*
+!/experiments/cross_generator/
+!/experiments/explainability/
+!/experiments/frequency_closure/
+!/experiments/gen_inpaint/
+!/experiments/improve/
+!/experiments/lay/
+!/experiments/track_a_benchmark/
+
+__pycache__/
+.ipynb_checkpoints/
+cache/
+figs-*/
+study_cards/
+study_key.csv
+STUDY_PROTOCOL.md
+*_run1.*
+*.zip
+*.pt
+*.pth
+*.tar
+*.npy
+*.npz
+*.jsonl
+*.log
+xai_curves*.csv
